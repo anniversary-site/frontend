@@ -2,9 +2,10 @@
 
 :root {
   /* Color */
-  --color-primary: #ad3d65;
-  --color-primary-pressed: #87304f;
-  --color-primary-weak: #fce8f0;
+  --color-primary: #c24773;
+  --color-highlight: #ad3d65;
+  --color-primary-pressed: #b4426b;
+  --color-primary-weak: #fff0f6;
   --color-grey-900: #191f28;
   --color-grey-700: #4e5968;
   --color-grey-600: #6b7684;
