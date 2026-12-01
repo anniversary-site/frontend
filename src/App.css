@@ -164,13 +164,14 @@ textarea {
   margin: auto;
   text-align: center;
   padding: var(--space-40) 0;
+  padding-top: calc(var(--space-40) + 10svh);
 }
 .home-content {
   min-height: calc(100svh - var(--size-header-desktop));
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
 }
 .home-content .eyebrow {
   margin-bottom: var(--space-12);
