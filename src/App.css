@@ -1456,8 +1456,8 @@ a.logo,
   top: 50%;
   height: 36px;
   transform: translateY(-50%);
-  background: rgba(49, 130, 246, 0.8);
-  border-block: 1px solid rgba(49, 130, 246, 0.8);
+  background: color-mix(in srgb, var(--color-primary) 80%, transparent);
+  border-block: 1px solid color-mix(in srgb, var(--color-primary) 80%, transparent);
 }
 .range-calendar .calendar-day.range-start::before {
   left: 50%;
@@ -1765,7 +1765,7 @@ a.logo,
   padding: 12px;
   border-radius: 12px;
   background: var(--color-white);
-  color: #245eaa;
+  color: var(--color-primary-pressed);
   font-size: 14px;
   line-height: 21px;
   text-align: left;
