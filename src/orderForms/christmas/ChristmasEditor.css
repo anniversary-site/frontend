@@ -7,6 +7,12 @@
 .christmas-editor-heading p { margin: 0; color: #554c49; line-height: 1.5; }
 .christmas-editor-progress { white-space: nowrap; padding: 0.5rem 0.8125rem; border: 0.0625rem solid #a58673; border-radius: 62.4375rem; font-weight: 700; }
 .christmas-editor-frame-wrap { position: relative; overflow: hidden; border: 0.3125rem solid #315247; border-radius: 0.75rem; box-shadow: 0 1rem 2.375rem #2b302b30; background: #315247; }
+.christmas-editor:not(.cupid-order-editor) .christmas-editor-frame-wrap {
+  border-color: transparent;
+  background:
+    linear-gradient(#315247, #315247) padding-box,
+    repeating-linear-gradient(135deg, #a83d42 0 .65rem, #65734e .65rem 1.3rem) border-box;
+}
 .cupid-order-editor .christmas-editor-frame-wrap { border-color: #b8456b; background: #b8456b; }
 .cupid-order-editor .christmas-editor-eyebrow { color: #a63b71; }
 .christmas-editor-frame-wrap iframe { display: block; width: 100%; height: clamp(24rem, 72dvh, 47.5rem); border: 0; }
